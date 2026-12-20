@@ -1,4 +1,4 @@
-namespace core;
+namespace science_quasi_core;
 
 import std;
 

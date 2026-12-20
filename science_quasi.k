@@ -1,7 +1,7 @@
 namespace science_quasi;
 
 import std;
-import .internal.core;
+import .internal.science_quasi_core;
 
 struct QuasiPoint {
     ok:     bool   = false,
@@ -22,7 +22,7 @@ fn next_point(index: i64, dims: i64) -> QuasiPoint {
     let bases = [2, 3, 5, 7];
     var out = QuasiPoint { ok: true, rc: 0, dims: dims, .. };
     for d in 0..dims {
-        out.coords[d] = core::radical_inverse(index, bases[d]);
+        out.coords[d] = science_quasi_core::radical_inverse(index, bases[d]);
     }
     return out;
 }
