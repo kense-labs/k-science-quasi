@@ -1,0 +1,8 @@
+{
+  "scope": "多维 Halton / Van der Corput 低差异序列点生成器（素数基 2,3,5,7），校验维数与序号并保证点落于 [0,1)^d。",
+  "domain": "维数 0..5 与序列序号 0..5 共 30 组状态，对照独立基-2 反转参考值。",
+  "mutant": [
+    "    if dims < 1 || dims > 4 || index < 0 {",
+    "    if dims < 1 || dims >= 4 || index < 0 {"
+  ]
+}
