@@ -1,6 +1,6 @@
 # k-science-quasi
 
-K1632 · 低差异序列 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1632 · 低差异序列 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多维 Halton / Van der Corput 低差异序列点生成器（素数基 2,3,5,7），校验维数与序号并保证点落于 [0,1)^d。
 
@@ -11,7 +11,7 @@ K1632 · 低差异序列 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import science_quasi;`：
 
 ```sh
-k add kense-labs/k-science-quasi --version "^0.1.0"
+k add kense-labs/k-science-quasi --version "^0.1.1"
 k lock
 k audit
 ```
