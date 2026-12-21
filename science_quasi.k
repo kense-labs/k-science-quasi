@@ -10,12 +10,12 @@ struct QuasiPoint {
     coords: f64[4] = [0.0; 4],
 }
 
-fn quasi_diagnostic(rc: i64) -> const u8[:] {
+inline fn quasi_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid dimension (1..4) or negative index";
 }
 
-fn next_point(index: i64, dims: i64) -> QuasiPoint {
+inline fn next_point(index: i64, dims: i64) -> QuasiPoint {
     if dims < 1 || dims > 4 || index < 0 {
         return QuasiPoint { ok: false, rc: 1, .. };
     }
